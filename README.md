@@ -10,31 +10,24 @@
 
 ## 关于我
 
-我一直在学习技术，也喜欢做一些小工具，更想做出真正属于自己的产品。
+你好，我是布吉岛。
 
-我希望把无聊做有趣，把复杂讲清楚，把问题解决。
+我喜欢探索不同的技术领域，也在不断开发自己的产品。
 
-**Make it happen!**
+我也喜欢通过写作表达自己的想法，微信公众号「程序员布吉岛」是我主要的技术分享空间。
 
-## 代表项目
+除此之外，我也是一名重度 AI 玩家，目前几乎已经将 AI 融入日常学习、开发和创作的各个环节。
 
-- **[bujidao-ai](https://github.com/itkdm/bujidao-ai)** — 基于芋道源码的企业级 AI 扩展项目，聚焦业务能力治理与 Remote MCP Server 接入。
-- **[aiagentguide](https://github.com/itkdm/aiagentguide)** — 面向中文开发者的 AI Agent 开发指南，涵盖基础原理、工程实践与项目落地。[在线阅读](https://aiagentguide.cn/)
+我的人生格言是：
 
-### 更多项目
+**从不知道，到做得到。**
 
-<p align="center">
-  <a href="https://github.com/itkdm/side-lying-monitor">
-    <img
-      alt="side-lying-monitor repository card"
-      src="https://github-readme-stats-chi-three-19.vercel.app/api/pin/?username=itkdm&repo=side-lying-monitor&show_owner=true&hide_border=true&title_color=2f80ed&icon_color=2f80ed&text_color=4b5563&bg_color=00000000"
-    />
-  </a>
-</p>
+希望有一天，我能够做出真正具有商业价值的产品，开发出对大家有帮助的开源项目。也希望我的文章能够帮助你了解一些新知识，并在这个过程中认识更多志同道合的朋友。
 
-## 探索路径
+## 开源项目
 
-`测试 -> DevOps -> 安全 -> 前端 -> Python -> Rust -> AI -> 设计 -> 产品`
+- [bujidao-ai](https://github.com/itkdm/bujidao-ai) — 面向企业业务系统的 AI 能力治理与 MCP 接入项目。
+- [aiagentguide](https://github.com/itkdm/aiagentguide) — 面向中文开发者的 AI Agent 开发指南。
 
 ## GitHub 数据
 
@@ -62,7 +55,8 @@
   />
 </p>
 
-## 联系方式
+## 联系我
 
-- 网站: https://itkdm.com
-- 邮箱: contact@itkdm.com
+- 个人网站：[itkdm.com](https://itkdm.com)
+- 微信公众号：程序员布吉岛
+- 邮箱：[contact@itkdm.com](mailto:contact@itkdm.com)
