@@ -18,40 +18,12 @@
 
 ## 代表项目
 
-<h3 align="center">
-  <a href="https://github.com/itkdm/open-lab-components">open-lab-components</a>
-</h3>
-
-<p align="center">
-  <a href="https://github.com/itkdm/open-lab-components">
-    <img alt="Repo badge" src="https://img.shields.io/badge/Repo-open--lab--components-2563eb?style=flat-square&logo=github" />
-  </a>
-  <a href="https://olc.itkdm.com">
-    <img alt="Demo badge" src="https://img.shields.io/badge/Demo-olc.itkdm.com-0f766e?style=flat-square" />
-  </a>
-  <a href="https://github.com/itkdm/open-lab-components/tree/main/docs">
-    <img alt="Docs badge" src="https://img.shields.io/badge/Docs-Project%20Docs-475569?style=flat-square" />
-  </a>
-  <a href="https://github.com/itkdm/open-lab-components/issues">
-    <img alt="Feedback badge" src="https://img.shields.io/badge/Feedback-Issues-f59e0b?style=flat-square&logo=github" />
-  </a>
-</p>
-
-`open-lab-components` 是我在长期投入的一个开源项目，试着把教育、前端组件、AI 和系统设计放到同一个语境里。
-
-它不是一个技术含量很高、靠炫技取胜的项目，但我相信它有很实际的价值：让内容更有趣，让交互更易理解，让组件更可复用，也让一个想法真正经历从设计到实现、再到打磨的完整产品构建过程。
-
-对我来说，它不只是一些组件，更是一条持续把想法做成产品的实践路径。
+- **[bujidao-ai](https://github.com/itkdm/bujidao-ai)** — 基于芋道源码的企业级 AI 扩展项目，聚焦业务能力治理与 Remote MCP Server 接入。
+- **[aiagentguide](https://github.com/itkdm/aiagentguide)** — 面向中文开发者的 AI Agent 开发指南，涵盖基础原理、工程实践与项目落地。[在线阅读](https://aiagentguide.cn/)
 
 ### 更多项目
 
 <p align="center">
-  <a href="https://github.com/itkdm/Agent-Remote-Bridge">
-    <img
-      alt="Agent-Remote-Bridge repository card"
-      src="https://github-readme-stats-chi-three-19.vercel.app/api/pin/?username=itkdm&repo=Agent-Remote-Bridge&show_owner=true&hide_border=true&title_color=2f80ed&icon_color=2f80ed&text_color=4b5563&bg_color=00000000"
-    />
-  </a>
   <a href="https://github.com/itkdm/side-lying-monitor">
     <img
       alt="side-lying-monitor repository card"
