@@ -9,29 +9,25 @@
 />
 
 ## About Me
-I keep learning new technologies, enjoy building small tools, and want to create products of my own.  
-I want to make boring things interesting, make complex things clear, and solve real problems.  
-**Make it happen!**
 
-## Featured Projects
+Hi, I'm Bujidao.
 
-- **[bujidao-ai](https://github.com/itkdm/bujidao-ai)** — An enterprise AI extension built on ruoyi-vue-pro, focused on business capability governance and remote MCP integration.
-- **[aiagentguide](https://github.com/itkdm/aiagentguide)** — A Chinese-language guide to AI Agent development, covering fundamentals, engineering practices, and real-world implementation. [Read online](https://aiagentguide.cn/)
+I enjoy exploring different areas of technology and continue to build products of my own.
 
-### More Projects
+I also enjoy expressing my thoughts through writing. My WeChat Official Account, 「程序员布吉岛」, is where I share most of my technical content.
 
-<p align="center">
-  <a href="https://github.com/itkdm/side-lying-monitor">
-    <img
-      alt="side-lying-monitor repository card"
-      src="https://github-readme-stats-chi-three-19.vercel.app/api/pin/?username=itkdm&repo=side-lying-monitor&show_owner=true&hide_border=true&title_color=2f80ed&icon_color=2f80ed&text_color=4b5563&bg_color=00000000"
-    />
-  </a>
-</p>
+I'm also a heavy AI user and have integrated AI into almost every part of my daily learning, development, and creative work.
 
-## Exploration Path
+My personal motto is:
 
-`Test -> DevOps -> Security -> Frontend -> Python -> Rust -> AI -> Design -> Product`
+**From not knowing to making it happen.**
+
+I hope that one day I can build products with real commercial value and open-source projects that are useful to others. I also hope my articles help you learn something new and that I meet more like-minded people along the way.
+
+## Open Source Projects
+
+- [bujidao-ai](https://github.com/itkdm/bujidao-ai) — AI capability governance and MCP integration for enterprise business systems.
+- [aiagentguide](https://github.com/itkdm/aiagentguide) — A Chinese-language guide to AI Agent development.
 
 ## GitHub Stats
 
@@ -61,5 +57,6 @@ A quick snapshot of my public GitHub activity and language mix.
 
 ## Contact
 
-- Website: https://itkdm.com
-- Email: contact@itkdm.com
+- Website: [itkdm.com](https://itkdm.com)
+- WeChat Official Account: 程序员布吉岛
+- Email: [contact@itkdm.com](mailto:contact@itkdm.com)
