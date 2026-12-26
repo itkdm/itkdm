@@ -13,42 +13,14 @@ I keep learning new technologies, enjoy building small tools, and want to create
 I want to make boring things interesting, make complex things clear, and solve real problems.  
 **Make it happen!**
 
-## Featured Project
+## Featured Projects
 
-<h3 align="center">
-  <a href="https://github.com/itkdm/open-lab-components">open-lab-components</a>
-</h3>
-
-<p align="center">
-  <a href="https://github.com/itkdm/open-lab-components">
-    <img alt="Repo badge" src="https://img.shields.io/badge/Repo-open--lab--components-2563eb?style=flat-square&logo=github" />
-  </a>
-  <a href="https://olc.itkdm.com">
-    <img alt="Demo badge" src="https://img.shields.io/badge/Demo-olc.itkdm.com-0f766e?style=flat-square" />
-  </a>
-  <a href="https://github.com/itkdm/open-lab-components/tree/main/docs">
-    <img alt="Docs badge" src="https://img.shields.io/badge/Docs-Project%20Docs-475569?style=flat-square" />
-  </a>
-  <a href="https://github.com/itkdm/open-lab-components/issues">
-    <img alt="Feedback badge" src="https://img.shields.io/badge/Feedback-Issues-f59e0b?style=flat-square&logo=github" />
-  </a>
-</p>
-
-`open-lab-components` is a long-term open-source project I have been building over time, where education, frontend components, AI, and system thinking come together.
-
-What matters to me is not showing off technical tricks, but creating something genuinely useful: making content more engaging, interactions easier to understand, components easier to reuse, and carrying an idea through the full process of building a complete product.
-
-To me, it is more than a component library. It is an ongoing way of turning ideas into real products.
+- **[bujidao-ai](https://github.com/itkdm/bujidao-ai)** — An enterprise AI extension built on ruoyi-vue-pro, focused on business capability governance and remote MCP integration.
+- **[aiagentguide](https://github.com/itkdm/aiagentguide)** — A Chinese-language guide to AI Agent development, covering fundamentals, engineering practices, and real-world implementation. [Read online](https://aiagentguide.cn/)
 
 ### More Projects
 
 <p align="center">
-  <a href="https://github.com/itkdm/Agent-Remote-Bridge">
-    <img
-      alt="Agent-Remote-Bridge repository card"
-      src="https://github-readme-stats-chi-three-19.vercel.app/api/pin/?username=itkdm&repo=Agent-Remote-Bridge&show_owner=true&hide_border=true&title_color=2f80ed&icon_color=2f80ed&text_color=4b5563&bg_color=00000000"
-    />
-  </a>
   <a href="https://github.com/itkdm/side-lying-monitor">
     <img
       alt="side-lying-monitor repository card"
